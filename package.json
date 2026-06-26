@@ -1,0 +1,20 @@
+{
+  "name": "files-(2)",
+  "version": "1.0.0",
+  "description": "A small backend that lets someone browse ~200,000 products (newest first), filter by category, and paginate through them stably even while data is being added or updated.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.4.2",
+    "express": "^5.2.1",
+    "pg": "^8.22.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.14"
+  }
+}
